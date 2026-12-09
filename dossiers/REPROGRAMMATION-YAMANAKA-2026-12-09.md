@@ -60,6 +60,28 @@ du modèle, qu'il faut connaître avant de l'utiliser pour autre chose.
 - Aucun mélange avec SRN-901 (aucun rapport scientifique ni commercial).
 - Aucune promesse : la reprogrammation partielle reste **préclinique**.
 
+## 4 bis. État de l'art vérifié — le champ est déjà en essai humain (9 décembre 2026)
+
+Ce n'est pas une « série spéciale » : c'est **l'axe le plus avancé de la recherche sur le
+vieillissement**, et il est désormais **en essai clinique chez l'homme**. Faits vérifiés :
+
+| Fait | Détail mesuré | Source |
+|---|---|---|
+| **ER-100 — premier essai humain de reprogrammation partielle** | NCT07290244 · **Life Biosciences Inc.** · **phase 1**, RECRUTING, **n = 18**, ouvert depuis **02/03/2026**, fin 2032 · indications : glaucome à angle ouvert et **NAION** · intervention : « ER-100 epigenetic therapy » | ClinicalTrials.gov API (9/12/2026) |
+| Autorisation FDA | IND autorisée en **janvier 2026** ; premier patient traité annoncé **juin 2026** ; données intermédiaires de phase I présentées à l'AAO **octobre 2026** (presse, à confirmer sur publication) | presse/communiqués |
+| **Altos Labs** | travaux 2026 sur le **« mesenchymal drift »** inversé par reprogrammation partielle (jeu de données ENA PRJNA1263275, mai 2026) | ENA / The Innovation 2026 |
+| **NewLimit** | plateforme de découverte de « payloads » de reprogrammation + modèles d'IA prédisant l'âge cellulaire à partir de profils génomiques endothéliaux (2026) | blog NewLimit |
+
+**Conséquence directe pour notre programme :**
+
+1. OpenGenes **n'a aucune donnée de survie** sur OSK — ce n'est pas une preuve d'absence
+   d'effet, c'est un **retard de la base** sur le champ le plus avancé. Il faut le dire ainsi.
+2. Notre pont C2S devient **le pendant transcriptomique** des horloges épigénétiques utilisées
+   par ce champ : le test de contrôle positif (transcriptomes de reprogrammation → Δâge négatif)
+   n'est plus un bonus, c'est **la validation externe principale**.
+3. Ce qu'il faut suivre : résultats ER-100 (phase I, 2026-2027), preprints Altos/NewLimit,
+   sécurité (tératomes, oncogénicité, perte d'identité cellulaire).
+
 ## 5. Prochaines étapes
 
 1. ✅ Six fiches publiées + dossier (ce document).
